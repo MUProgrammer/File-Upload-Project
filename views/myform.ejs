@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div>
+          <h1>File Upload</h1>
+        </div>
+      </div>
+      <form action="/submitform" method="POST" enctype="multipart/form-data" >
+        <div class="row">
+          <div>
+            <div>
+              <label for="fileinput">Name</label>
+              <input type="text" name="userfile" id="fileinput" />
+            </div>
+            <div>
+              <label for="fileinput">Uploads File</label>
+              <input type="file" multiple="multiple" name="userfile" id="fileinput" />
+            </div>
+            <div>
+              <input type="submit" />
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
